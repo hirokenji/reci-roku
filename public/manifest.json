@@ -1,0 +1,30 @@
+{
+  "name": "レシ録",
+  "short_name": "レシ録",
+  "description": "撮って、確かめて、家計簿に。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171510",
+  "theme_color": "#171510",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
